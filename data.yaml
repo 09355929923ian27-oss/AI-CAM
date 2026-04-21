@@ -1,0 +1,7 @@
+path: C:/AI_ParcelCamera/dataset # root dir
+train: images/train  # 770 images (70%)
+val: images/val      # 220 images (20%)
+test: images/test    # 110 images (10%) 
+
+names:
+  0: parcel

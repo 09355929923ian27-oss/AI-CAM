@@ -1,0 +1,13 @@
+# Ignore the 1,100+ raw images and labels (too big for GitHub)
+dataset/
+
+# Ignore the large base YOLO models (we can re-download these)
+yolov8m.pt
+yolov11n.pt
+
+# KEEP the final results (the ! means "do not ignore")
+!runs/detect/*/weights/best.pt
+
+# Ignore Python/System junk
+__pycache__/
+.vscode/
